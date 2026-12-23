@@ -24,7 +24,9 @@
       "skills"
     ]
   },
-  "bbMarketplace": {},
+  "bbMarketplace": {
+    "category": "tasks-and-workflows"
+  },
   "dependencies": {
     "@radix-ui/react-checkbox": "^1.4.2",
     "@radix-ui/react-slot": "^1.5.1",

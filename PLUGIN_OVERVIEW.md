@@ -1,4 +1,4 @@
-> Ship Auto · проверочная версия. Штатный Ship доступен по умолчанию. Защищённые режимы ждут допуска. [Условия B1–B3](docs/auto/B1-B3.md). [Маршруты](docs/auto/routes.md) · [Ограничения](docs/auto/compatibility.md) · [Приёмка](docs/auto/acceptance.md) · [Возврат](docs/auto/rollback.md). Ниже сохранено описание исходной версии.
+> Ship Auto · проверочная версия. Штатный Ship доступен по умолчанию. Защищённые режимы ждут допуска. [Условия B1–B3](https://github.com/smkuxi71-hash/bb-plugin-ship/blob/main/docs/auto/B1-B3.md). [Маршруты](https://github.com/smkuxi71-hash/bb-plugin-ship/blob/main/docs/auto/routes.md) · [Ограничения](https://github.com/smkuxi71-hash/bb-plugin-ship/blob/main/docs/auto/compatibility.md) · [Приёмка](https://github.com/smkuxi71-hash/bb-plugin-ship/blob/main/docs/auto/acceptance.md) · [Возврат](https://github.com/smkuxi71-hash/bb-plugin-ship/blob/main/docs/auto/rollback.md). Ниже сохранено описание исходной версии.
 
 Детерминированный дирижёр Ship для BB: ведёт задачу от разведки и дизайна до
 приёмки кодом, а не LLM-сессией.
